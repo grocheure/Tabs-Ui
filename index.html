@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabs UI</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+   <div class="tab-conatiner">
+    <div class="tabs">
+        <button class="tab active" onclick="openTab(event,'Tab1')">First Tab </button>
+        <button class="tab" onclick="openTab(event,'Tab2')">Second Tab</button>
+        <button class="tab" onclick="openTab(event,'Tab3')">Third Tab</button>
+    </div>
+
+    <div class="tab-content" id="Tab1">
+        <h1>This is the content for tab 1</h1>
+        <div class="img">
+            <img src="assets\eyes.jpg" alt="painting of an anime-girl's eye">
+        </div>
+    </div>
+    <div class="tab-content" id="Tab2" style="display: none;">
+        <h1>This is the content for tab 2</h1>
+        <div class="img">
+            <img src="assets\tree.jpg" alt="painting of a tree">
+        </div>
+    </div>
+    <div class="tab-content" id="Tab3" style="display: none;">
+        <h1>This is the content for tab 3</h1>
+        <div class="img">
+            <img src="assets\orange.jpg" alt="painting of an orange ">
+        </div>
+    </div>
+
+   </div>
+</body>
+</html>
